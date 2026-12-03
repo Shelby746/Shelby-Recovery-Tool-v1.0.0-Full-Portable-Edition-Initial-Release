@@ -28,9 +28,8 @@ MediaTek firmware flashing, ADB and Fastboot operations, partition management an
 driver deployment. It is distributed as a portable build, so it runs without an
 installer.
 
-This repository is the initial v1.0.0 source release. The compiled package,
-supporting tools and development resources are provided in the release archive
-listed under [Releases](../../releases).
+This repository is the initial v1.0.0 source release. It contains the
+application source, the portable build, supporting tools and drivers.
 
 ## Capabilities
 
@@ -43,14 +42,21 @@ listed under [Releases](../../releases).
 - **Driver support** — MediaTek and Transsion USB drivers.
 - **Development resources** — scripts, dependencies and supporting utilities.
 
-## Release archive
+## Repository layout
 
-| Artifact | Size | Contents |
-| --- | --- | --- |
-| `Shelby-Recovery-Tool-v1.0.0.zip` | 403 MB | Application source, compiled tools, drivers and supporting resources |
+| Path | Contents |
+| --- | --- |
+| `Tool/` | Portable application: launcher, Electron runtime, resources and locales |
+| `Source/` | Application source |
+| `tools/` | Supporting utilities and drivers |
 
-Download the archive from [Releases](../../releases), extract it, and read the
-included notes before running the application.
+The same tree is published as `Shelby-Recovery-Tool-v1.0.0.zip` on
+[Releases](../../releases).
+
+## Run
+
+Launch `Tool/Shelby Recovery Tool.exe`. No installer is required; the folder is
+self-contained.
 
 ## Requirements
 
@@ -62,7 +68,8 @@ included notes before running the application.
 ## Development
 
 1. Clone the repository.
-2. Extract the source archive from Releases.
+2. Review the committed source under `Source/` and the build resources under
+   `Tool/`.
 3. Review the project source files.
 4. Install the required dependencies.
 5. Configure the development environment.
