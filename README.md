@@ -1,90 +1,94 @@
+<h1 align="center">Shelby Recovery Tool v1.0.0</h1>
+
 <p align="center">
-  <strong>Android Device Servicing & Recovery Toolkit</strong>
-  <br>
-  Source Code • Development Resources • Utilities
+  Portable Windows toolkit for Android device servicing and MediaTek flashing.<br />
+  Initial source release.
 </p>
 
-📌 About
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4?style=flat-square" alt="Windows 10/11 x64" />
+  <img src="https://img.shields.io/badge/version-1.0.0-0A84FF?style=flat-square" alt="Version 1.0.0" />
+  <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license" />
+</p>
 
-Shelby Recovery Tool is a Windows-based Android device servicing and recovery toolkit designed to simplify device management, firmware flashing and recovery operations.
+<p align="center">
+  <a href="../../releases">Releases</a> &nbsp;·&nbsp;
+  <a href="#overview">Overview</a> &nbsp;·&nbsp;
+  <a href="#capabilities">Capabilities</a> &nbsp;·&nbsp;
+  <a href="#requirements">Requirements</a> &nbsp;·&nbsp;
+  <a href="#development">Development</a>
+</p>
 
-This repository contains the source code, development resources, supporting utilities and project documentation for Shelby Recovery Tool.
+---
 
-✨ Features
+## Overview
 
-- ⚡ MediaTek Flash Tool — Scatter-based firmware flashing support.
-- 📱 ADB Tools — Android Debug Bridge device detection and commands.
-- 🔧 Fastboot Tools — Device detection and GETVAR information.
-- 💾 Partition Management — Partition-related operations.
-- 📦 Portable Application — Windows application resources.
-- 🛠️ Driver Support — MediaTek and Transsion USB drivers.
-- 💻 Development Resources — Supporting scripts, dependencies and utilities.
+Shelby Recovery Tool is a Windows application for Android device servicing:
+MediaTek firmware flashing, ADB and Fastboot operations, partition management and
+driver deployment. It is distributed as a portable build, so it runs without an
+installer.
 
-📂 Repository Contents
+This repository is the initial v1.0.0 source release. The compiled package,
+supporting tools and development resources are provided in the release archive
+listed under [Releases](../../releases).
 
-This repository includes:
+## Capabilities
 
-- Source — Application source files.
-- Tool — Application binaries and supporting resources.
-- tools — Development scripts and utilities.
-- README.md — Project documentation.
+- **MediaTek flash** — scatter-based firmware flashing.
+- **ADB tools** — device detection and command execution over Android Debug
+  Bridge.
+- **Fastboot tools** — device detection and `getvar` information.
+- **Partition management** — partition-level operations on supported devices.
+- **Portable application** — self-contained Windows build.
+- **Driver support** — MediaTek and Transsion USB drivers.
+- **Development resources** — scripts, dependencies and supporting utilities.
 
-💻 Requirements
+## Release archive
 
-- Windows 10 / Windows 11
-- Git
-- Required development dependencies
-- Android USB drivers for device operations
-- Android device and USB data cable for testing
+| Artifact | Size | Contents |
+| --- | --- | --- |
+| `Shelby-Recovery-Tool-v1.0.0.zip` | 403 MB | Application source, compiled tools, drivers and supporting resources |
 
-🛠️ Development
+Download the archive from [Releases](../../releases), extract it, and read the
+included notes before running the application.
 
-1. Clone this repository.
-2. Open the project source files.
-3. Install the required dependencies.
-4. Configure the development environment.
-5. Build and test the application.
+## Requirements
 
-Clone Repository
+- Windows 10 or Windows 11, 64-bit
+- Android USB drivers for the target device
+- A data cable and a device for testing
+- Git and the project dependencies for development work
 
-git clone https://github.com/Shelby746/Shelby-Recovery-Tool-v1-Portable-Edition.git
+## Development
 
-🔌 Supported Technologies
+1. Clone the repository.
+2. Extract the source archive from Releases.
+3. Review the project source files.
+4. Install the required dependencies.
+5. Configure the development environment.
+6. Build and test the application.
+
+```bat
+git clone https://github.com/Shelby746/Shelby-Recovery-Tool-v1.0.0-Full-Portable-Edition-Initial-Release.git
+```
+
+## Supported technologies
 
 - Android Debug Bridge (ADB)
 - Fastboot
 - MediaTek platform utilities
 - Windows application development
-- Firmware and partition management utilities
+- Firmware and partition management
 
-⚠️ Disclaimer
+## Warning
 
-- This project is provided for educational and device-servicing purposes.
-- Always verify device model and firmware compatibility before flashing.
-- Back up important data before performing device operations.
-- Incorrect flashing or partition operations may cause device boot failures or data loss.
-- Use the software and source code at your own risk.
+- Verify device model and firmware compatibility before flashing.
+- Back up important data before any device operation.
+- Incorrect flashing or partition operations can cause boot failures or data
+  loss.
+- The software is provided for device-servicing and educational use, at your own
+  risk.
 
-👨‍💻 Developer
+## License
 
-Shelby
-
-GitHub: "@Shelby746" (https://github.com/Shelby746)
-
-📜 License
-
-This project is distributed under the MIT License.
-
-See the "LICENSE" file for licensing terms.
-
----
-
-<p align="center">
-  <strong>🚀 SHELBY RECOVERY TOOL</strong>
-  <br>
-  Built for Android servicing and recovery.
-  <br><br>
-  <strong>Developed by Shelby</strong>
-  <br>
-  © 2026 Shelby Development
-</p>
+MIT — see [LICENSE.txt](LICENSE.txt). Copyright (c) 2026 Shelby.
